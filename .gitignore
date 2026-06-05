@@ -1,0 +1,8 @@
+.env
+.netlify/
+node_modules/
+dist/
+build/
+functions/lib/
+firebase-debug.log
+firebase-debug.*.log
