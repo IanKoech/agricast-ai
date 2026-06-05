@@ -1,5 +1,8 @@
 .env
+functions/.env
+functions/.secret.local
 .netlify/
+.firebase/
 node_modules/
 dist/
 build/

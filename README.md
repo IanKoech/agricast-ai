@@ -48,16 +48,16 @@ WeatherAI weather endpoints currently require coordinates. AgriCast AI adds a sm
    npm --prefix functions install
    ```
 
-4. Copy the Firebase Functions environment file:
+4. Copy the Firebase Functions local secret file:
 
    ```bash
-   cp functions/.env.example functions/.env
+   cp functions/.secret.local.example functions/.secret.local
    ```
 
 5. Add your WeatherAI API key:
 
    ```bash
-   # functions/.env
+   # functions/.secret.local
    WEATHERAI_API_KEY=wai_your_key_here
    ```
 
